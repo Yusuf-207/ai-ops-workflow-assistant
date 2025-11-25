@@ -1,0 +1,5 @@
+id,source,text,timestamp,sender
+1,email,"Hi, my invoice shows the wrong amount. Please check the last payment.",2025-01-15 09:10:00,customer1@example.com
+2,support_form,"The app crashes whenever I try to upload a file.",2025-01-15 09:45:00,customer2@example.com
+3,internal_note,"Reminder: we need to update the pricing page before next week.",2025-01-15 10:30:00,ops_team@example.com
+4,email,"Can you explain the differences between the basic and premium plans?",2025-01-15 11:05:00,customer3@example.com
